@@ -1,0 +1,4 @@
+- Admins create, update and delete hackathons
+- Anyone can browse them
+- Participants can join active ones
+- we track who join which hackathon and when
